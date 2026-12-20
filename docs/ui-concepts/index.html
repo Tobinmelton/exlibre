@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExLibre — UI Concepts</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="concept-selector">
+    <div class="concept-brand">
+      <span class="brand-mark">E</span>
+      <div>
+        <strong>ExLibre</strong>
+        <span>Interface concept gallery</span>
+      </div>
+    </div>
+    <nav class="concept-tabs" aria-label="UI concepts">
+      <button class="concept-tab active" data-concept="inbox">1. Library Inbox</button>
+      <button class="concept-tab" data-concept="reading">2. Reading Room</button>
+      <button class="concept-tab" data-concept="operations">3. Curation Desk</button>
+      <button class="concept-tab" data-concept="focus">4. Review Focus</button>
+      <button class="concept-tab" data-concept="kindle">5. Kindle Transfer</button>
+    </nav>
+    <div class="concept-note">Static visual prototypes · No app code</div>
+  </div>
+
+  <main id="concept-root" aria-live="polite"></main>
+
+  <aside class="concept-notes" id="concept-notes"></aside>
+
+  <template id="icon-shelf">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h4v14H4zM10 5h4v14h-4zM16 7l3-1 2 13-3 .5z"/></svg>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

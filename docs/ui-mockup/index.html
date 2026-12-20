@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExLibre — UI Mockup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar">
+      <button class="brand" data-view="dashboard" aria-label="ExLibre dashboard">
+        <span class="brand-mark">E</span>
+        <span><strong>ExLibre</strong><small>Ebook library curator</small></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard">Dashboard</button>
+        <button class="nav-item" data-view="library">Library</button>
+        <button class="nav-item" data-view="quarantine">Quarantine <span class="nav-count">1,688</span></button>
+        <button class="nav-item" data-view="kindle">Kindle</button>
+      </nav>
+      <div class="global-search">
+        <span>⌕</span>
+        <input id="global-search" placeholder="Search your entire library…" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <div class="topbar-actions">
+        <button class="quiet-button" id="theme-button" aria-label="Toggle theme">◐</button>
+        <button class="quiet-button" data-view="settings" aria-label="Settings">⚙</button>
+        <button class="primary-button" data-open="add">＋ Add books</button>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <aside class="sidebar" id="sidebar">
+        <div id="sidebar-content"></div>
+        <div class="sidebar-bottom">
+          <div class="storage-title"><span>Library storage</span><span>68%</span></div>
+          <div class="storage-track"><i></i></div>
+          <small>184 GB of 270 GB</small>
+          <button class="profile">
+            <span class="avatar">TM</span>
+            <span><strong>Tobin</strong><small>Local profile</small></span>
+            <span>⋯</span>
+          </button>
+        </div>
+      </aside>
+      <main class="workspace" id="workspace" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" id="modal" role="dialog" aria-modal="true"></section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
