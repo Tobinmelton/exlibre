@@ -1,0 +1,15 @@
+target/
+dist/
+frontend/node_modules/
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
